@@ -1,6 +1,6 @@
 # Sistema de Otimização de Corte de Tubos
 
-Este é um sistema web responsivo para gerenciar e planejar o corte de tubos em sua melhor capacidade (resolvendo o problema de corte unidimensional ou *1D Cutting Stock*), projetado com a identidade visual e cores da **Brutale Implementos Agrícolas** (Ibaté-SP).
+Este é um sistema web responsivo para gerenciar e planejar o corte de tubos em sua melhor capacidade (resolvendo o problema de corte unidimensional ou *1D Cutting Stock*).
 
 ## 🚀 Funcionalidades
 
