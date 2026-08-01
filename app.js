@@ -6,6 +6,7 @@ const App = {
     document.getElementById('btn-theme').addEventListener('click', this.toggleTheme);
     document.getElementById('btn-settings').addEventListener('click', () => this.showSettingsModal());
     document.getElementById('btn-reset').addEventListener('click', () => this.handleResetDb());
+    document.getElementById('btn-print').addEventListener('click', () => this.handlePrint());
     document.getElementById('btn-otimizar').addEventListener('click', () => this.handleOtimizar());
 
     // Vincular Mudança de Abas (Tabs)
@@ -99,6 +100,14 @@ const App = {
       window.Db.reset();
       this.renderAll();
       alert('Banco de dados restaurado com dados de sementes originais!');
+    }
+  },
+
+  handlePrint() {
+    try {
+      window.print();
+    } catch (err) {
+      alert(`Erro ao abrir a impressão: ${err.message}`);
     }
   },
 
